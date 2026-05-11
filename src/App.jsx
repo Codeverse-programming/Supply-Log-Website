@@ -7,7 +7,7 @@ function App() {
     <div>
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/Supply-Log-Website" element={<Home />} />
         </Routes>
       </BrowserRouter>
     </div>

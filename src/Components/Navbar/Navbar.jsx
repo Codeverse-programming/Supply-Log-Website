@@ -10,7 +10,7 @@ function Navbar() {
   return (
     <>
       <header class=" flex justify-center items-center w-full zindex px-4 lg:px-14 xl:px-20 py-5 bg-transparent">
-        <Link to="/">
+        <Link to="/Supply-Log-Website">
           <div class="logo flex items-center gap-1 cursor-pointer">
             <img src={logo} alt="logo" class=" cursor-pointer" />
             <div class="text">
@@ -25,7 +25,7 @@ function Navbar() {
           <input type="checkbox" name="burger" id="burger" />
           <ul class=" lg:flex lg:bg-transparent lg:gap-14 lg:items-center lg:justify-center fixed zindex top-0 lg:static w-0 lg:w-full lg:h-full h-full pt-10 lg:pt-0 right-0 transition-all">
             <div className="flex justify-between items-center">
-              <Link to="/" class="">
+              <Link to="/Supply-Log-Website" class="">
                 <div class="logo lg:hidden flex items-center gap-1">
                   <img src={logo} alt="logo" class="" />
                   <div class="text">
