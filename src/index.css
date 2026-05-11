@@ -1,0 +1,111 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&display=swap");
+
+@theme {
+  --font-heading-font: "Space Grotesk", sans-serif;
+  --font-paragraph-font: "Inter", sans-serif;
+  --font-sub-heading-font: "DM Mono", monospace;
+  --bg-bg1: #a4a7ae;
+  --bg-bg2: #8cdd00;
+  --bg-bg3: #ebf9d2;
+}
+
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+input[type="checkbox"] {
+  display: none;
+}
+
+nav #burger:checked ~ ul {
+  width: 100%;
+  transition: all 0.3s ease;
+  background-color: white;
+  padding-left: 2em;
+  padding-right: 2em;
+  overflow-y: auto;
+}
+
+ul li a::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: #8cdd00;
+  transition: width 0.5s;
+}
+
+ul li a:hover::before {
+  width: 100%;
+}
+
+.space {
+  line-height: 2.5;
+  background-color: red;
+}
+
+.rgb {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.break {
+  word-wrap: break-word;
+  break-after: always;
+  word-break: keep-all;
+}
+
+.zindex {
+  z-index: 99;
+}
+
+.oneIndex {
+  z-index: 1;
+}
+
+.backIndex {
+  z-index: -1;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  /* z-index: 99; */
+}
+
+.side-shadow {
+  box-shadow: 10px 10px 0px black;
+}
+
+.typed-cursor {
+  display: none;
+}
+
+@layer utilities {
+  @keyframes scroll {
+    0% {
+      transform: translateX(0);
+    }
+
+    100% {
+      transform: translateX(-50%);
+    }
+  }
+
+  .animate-scroll {
+    animation: scroll 20s linear infinite;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .testimonials-container {
+    max-height: 55rem;
+  }
+}
